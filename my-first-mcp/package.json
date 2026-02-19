@@ -1,0 +1,16 @@
+{
+  "name": "my-first-mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP server with timer tools - class assignment",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "timer"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
